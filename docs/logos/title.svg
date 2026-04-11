@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 80">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Lobster&amp;display=swap');
+    </style>
+  </defs>
+  <text x="250" y="60" text-anchor="middle" font-family="'Lobster', cursive" font-size="64" fill="#0E3B21">OcosinGO</text>
+</svg>
